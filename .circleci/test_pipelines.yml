@@ -1,0 +1,20 @@
+# Placeholder config for the separate CircleCI "test pipeline".
+# The real test-pipeline / test-splicing-pipeline jobs live in config.yml.
+# Set up to pass automatically.
+version: 2
+jobs:
+  test-pipeline-placeholder:
+    docker:
+      - image: cimg/base:current
+    steps:
+      - run:
+          name: Placeholder
+          command: echo "Tests run from config.yml; nothing to do here"
+workflows:
+  version: 2
+  test-pipeline-placeholder:
+    jobs:
+      - test-pipeline-placeholder:
+          filters:
+            tags:
+              only: /.*/
