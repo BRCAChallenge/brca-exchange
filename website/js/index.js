@@ -36,6 +36,7 @@ require('isotope-packery');
 import debounce from 'lodash/debounce';
 
 var brcaLogo = require('./img/BRCA-Exchange-tall-tranparent.png');
+var brcaSymposium = require('./img/brcasymposium_2027_banner.png');
 var logos = require('./logos');
 var slugify = require('./slugify');
 
@@ -193,6 +194,18 @@ class HomeRaw extends React.Component {
 		   <h3>
 			If you have questions about BRCA genes, genetic testing, or cancer risk, visit  our <Link to={'/resources'}>Resources</Link> page.
 		   </h3>
+		</Row>
+		<Row>
+		    <Col sm={{ span: 8, offset: 2 }} className="text-center mt-3">
+		        <p className="fs-5">
+		            The BRCA Symposium in Montréal, Canada will be discussing new developments in BRCA 1/2 research.
+		            The symposium will take place from May 17-20, 2027.
+		            For more information please visit <a href="https://brcasymposium.ca/" target="_blank" rel="noopener noreferrer">https://brcasymposium.ca/</a>
+		        </p>
+		        <a href="https://brcasymposium.ca/" target="_blank" rel="noopener noreferrer">
+		            <img src={brcaSymposium} alt="BRCA Symposium 2027, Montréal, Canada" className="img-fluid" />
+		        </a>
+		    </Col>
 		</Row>
                 <Row>
                     <div className="jumbotron homepage-jumbotron">
